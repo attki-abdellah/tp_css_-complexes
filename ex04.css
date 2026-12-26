@@ -1,0 +1,24 @@
+div {
+ border: 4px solid #0070c0;
+ padding: 10px;
+ width: 420px;
+}
+h1 {
+  border: 2px solid #c2185b; 
+}
+p { 
+  border: 2px dashed green; padding: 5px; 
+}
+/*
+
+1) Le parent du h1 est le div.
+   Le parent du div est le body.
+
+2) Nouvel arbre DOM :
+   body
+   └── div
+       ├── h1
+       ├── p  (Paragraphe 1)
+       └── p  (Paragraphe 2)
+           └── span
+*/
