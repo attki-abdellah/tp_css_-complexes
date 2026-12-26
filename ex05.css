@@ -1,0 +1,16 @@
+h2 + p {
+ color: red;
+}
+
+p + p {
+ background-color: #eeeeee;
+}
+/*
+
+1) Le Paragraphe 1 n'est plus rouge, car
+   il ne vient plus juste après le h2 :
+   le hr est placé entre eux.
+
+2) p + p cible les Paragraphes 2 et 4, car
+   chacun vient juste après un autre p.
+*/
