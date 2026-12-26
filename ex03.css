@@ -1,0 +1,25 @@
+p[lang|="fr"] {
+ color: blue;
+}
+
+[href^="https"] {
+ color: green;
+}
+
+[src$=".jpg"] {
+ border: 3px solid red;
+}
+
+[title*="important"] {
+ background: yellow;
+}
+/*
+1) "pas important" est aussi surligné car
+   *= vérifie seulement que la valeur du
+   title contient le texte "important",
+   sans comprendre le sens de la phrase.
+
+2) Le sélecteur des images .png :
+   img[src$=".png"]
+*/
+
