@@ -9,4 +9,15 @@
 [class~="important"] {
  font-weight: bold;
 }
+/*
 
+1) Les éléments bleus sont "Centre de santé
+   de Bouizakarne" et "Garde 24h/24", car ils
+   ont l'attribut title. "Dispensaire de
+   Taghjijt" n'a pas cet attribut.
+
+2) "Ambulance indisponible" n'est plus en
+   gras, car = exige que la valeur soit
+   exactement "important", or sa classe est
+   "important warning".
+*/
