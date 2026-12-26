@@ -1,0 +1,20 @@
+body { border: 3px solid black; }
+body > * { border: 3px solid blue; }
+body > * > * { border: 3px solid red; }
+body > * > * > * { border: 3px solid green; }
+body > * > * > * > * { border: 3px solid orange; }
+
+/*
+2) Premier section :
+   parent : main
+   enfants : h2, p, p
+   frère : la deuxième section
+
+3) Les li descendants de main : les trois li
+   (Nettoyage, Réparation de la pompe,
+   Analyse de l'eau).
+
+4) h1 et h2 ne sont pas frères, car ils n'ont
+   pas le même parent : h1 est dans header,
+   h2 est dans section.
+*/
